@@ -30,6 +30,7 @@ There is no goal to list the *sources* of media for immersion.
   - [Yomitan](https://github.com/themoeway/yomitan) - fork of Yomichan by [TheMoeWay](https://github.com/themoeway).
   - [Yezichak](https://github.com/StefanVukovic99/yezichak) - fork for languages besides Japanese.
 - [10ten](https://github.com/birchill/10ten-ja-reader) - hover-over dictionary.
+- [Subtitle Translator](https://chromewebstore.google.com/detail/subtitle-translator-learn/floomboamhlmkalghefpabefhciknllf) - Chrome extension (Chrome 138+, desktop): hover a word in video subtitles to see its translation, on-device. Saves words with the sentence, flashcards, export to Anki. Free.
 
 ## System-wide
 - [VocabSieve](https://github.com/FreeLanguageTools/vocabsieve) — desktop Yomichan-like tool for many languages.

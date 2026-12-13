@@ -58,6 +58,7 @@ There is no goal to list the *sources* of media for immersion.
 - [AppForLanguage](https://appforlanguage.com/) — toolbox.
 - [Migaku](https://www.migaku.io/) — toolbox.
 - [LingQ](https://www.lingq.com) — toolbox.
+- [ShadowSub](https://shadowsub.com/) — browser player and Chrome extension that pauses YouTube videos, podcasts or your own files after each line for shadowing and dictation, with Anki export.
 
 # :book: Books, manga, comics, and OCR
 - [ttsu](https://github.com/ttu-ttu/ebook-reader) - e-book reader that supports Yomichan forks.

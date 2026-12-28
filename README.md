@@ -30,6 +30,7 @@ There is no goal to list the *sources* of media for immersion.
   - [Yomitan](https://github.com/themoeway/yomitan) - fork of Yomichan by [TheMoeWay](https://github.com/themoeway).
   - [Yezichak](https://github.com/StefanVukovic99/yezichak) - fork for languages besides Japanese.
 - [10ten](https://github.com/birchill/10ten-ja-reader) - hover-over dictionary.
+- [SRT to Anki Converter](https://twocaptions.com/tools/srt-to-anki-csv/) - free browser tool that converts SRT or VTT subtitle files into an Anki .apkg deck or CSV, locally in the browser.
 
 ## System-wide
 - [VocabSieve](https://github.com/FreeLanguageTools/vocabsieve) — desktop Yomichan-like tool for many languages.
@@ -58,6 +59,7 @@ There is no goal to list the *sources* of media for immersion.
 - [AppForLanguage](https://appforlanguage.com/) — toolbox.
 - [Migaku](https://www.migaku.io/) — toolbox.
 - [LingQ](https://www.lingq.com) — toolbox.
+- [TwoCaptions](https://twocaptions.com/) - browser extension for Chrome, Edge and Firefox that shows dual subtitles on YouTube, with an optional Pro tier that adds offline dictionaries and Anki-ready CSV export.
 
 # :book: Books, manga, comics, and OCR
 - [ttsu](https://github.com/ttu-ttu/ebook-reader) - e-book reader that supports Yomichan forks.

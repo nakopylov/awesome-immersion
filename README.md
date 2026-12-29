@@ -79,6 +79,7 @@ There is no goal to list the *sources* of media for immersion.
 ## Japanese
 - [JPDB](https://jpdb.io/) — media by difficulty with extensive vocabulary statistics.
 - [Natively](https://learnnatively.com/) — book-reading community for Japanese language learners, by difficulty level.
+- [Lingo Arena](https://lingo-arena.com/) — level-matched Japanese listening and reading practice by JLPT level (N5–N1), also for English and French (CEFR A1–C2).
 
 # Example banks
 ## Many languages

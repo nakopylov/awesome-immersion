@@ -58,6 +58,7 @@ There is no goal to list the *sources* of media for immersion.
 - [AppForLanguage](https://appforlanguage.com/) — toolbox.
 - [Migaku](https://www.migaku.io/) — toolbox.
 - [LingQ](https://www.lingq.com) — toolbox.
+- [KoeSub](https://koesub.meikaze.org/) — Chrome/Edge/Brave extension for YouTube, Netflix, and Amazon Prime Video: AI-cleans broken/unpunctuated CC into readable bilingual subs, matches subtitle tracks & locks timing in 3s by voice for raw episodes, and adds instant drag-select lookup + contextual Q&A, blur blind listening, and Anki export (free native dual subs/local SRT + optional Pro; [open-source offline CC/sync tools](https://github.com/naradacarb218-star/koesub-subtitle-toolkit)).
 
 # :book: Books, manga, comics, and OCR
 - [ttsu](https://github.com/ttu-ttu/ebook-reader) - e-book reader that supports Yomichan forks.
